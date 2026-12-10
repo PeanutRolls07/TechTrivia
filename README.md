@@ -700,13 +700,11 @@ These are potential development directions, not necessarily features already imp
 
 TechTrivia was developed collaboratively.
 
-|--------------------|-------------------------------|
-|     Contributor    | Responsibility                |
-|--------------------|-------------------------------|
-| Arvin E. Endico    | Game Development              |
-| Kent Lester Zabala | Backend / API                 |
-| Diana Mae Canoy    | Database Management / Testing |
-|--------------------|-------------------------------|
+| Contributor | Responsibility |
+|---|---|
+| Arvin E. Endico | Game Development |
+| Kent Lester Zabala | Backend / API |
+| Diana | Database Management / Testing |
 
 *Contributor roles describe the team's project responsibilities.*
 
