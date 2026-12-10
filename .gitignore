@@ -1,0 +1,19 @@
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local soft-delete backup
+backup_db/soft_deletes.json
+
+# Local database backups and notification records
+backup_db/*.sql
+backup_db/notifications.json
