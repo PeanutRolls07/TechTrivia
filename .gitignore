@@ -17,3 +17,7 @@ backup_db/soft_deletes.json
 # Local database backups and notification records
 backup_db/*.sql
 backup_db/notifications.json
+
+# Local duplicate and archived files
+/Question bgm modal/
+/models.zip
